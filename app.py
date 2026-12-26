@@ -121,6 +121,7 @@ def new_measure_button(key: str) -> int:
 def sidebar():
     st.sidebar.title("📡 AI Line Analyzer")
     st.sidebar.caption("Analyse intelligente de lignes cuivre, fibre et radio")
+    st.sidebar.caption("Created by **Sabir Mgalles**")
     st.sidebar.checkbox("Utiliser l'API FastAPI", key="use_api",
                         help="Sinon, les modèles sont appelés directement dans Streamlit.")
     st.sidebar.text_input("URL de l'API", "http://localhost:8000", key="api_url",

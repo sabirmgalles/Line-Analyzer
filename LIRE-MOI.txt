@@ -1,0 +1,15 @@
+AI Line Analyzer 4D - Created by Sabir Mgalles
+
+WINDOWS
+1. Extraire le ZIP (clic droit > Extraire tout).
+2. Double-cliquer sur "AI Line Analyzer.vbs". Une icône est créée sur le Bureau.
+3. Ensuite, un clic sur l'icône du Bureau suffit (double-clic selon vos réglages). Aucun terminal.
+
+Pré-requis, une seule fois : Python 3.11+ (python.org, cocher "Add python.exe to PATH").
+Le premier lancement installe les dépendances (internet requis, quelques minutes).
+Arrêt : bouton "Arrêter la plateforme", ou fermer la fenêtre (arrêt automatique après environ 3 min).
+En cas de problème : voir lancement.log
+Ne déplacez pas le dossier après création de l'icône (sinon recliquez sur le .vbs).
+
+TEST : voir test_data/COMMENT-TESTER.txt
+MISE A JOUR : arretez d'abord l'ancienne version, puis lancez le .vbs de ce nouveau dossier.
